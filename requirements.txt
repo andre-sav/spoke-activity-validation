@@ -1,0 +1,17 @@
+# Spoke Activity Validation - Python Dependencies
+
+# HTTP client
+requests>=2.31.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Date handling
+python-dateutil>=2.8.2
+
+# Data processing
+pandas>=2.0.0
+
+# Dashboard
+streamlit>=1.29.0
+plotly>=5.18.0

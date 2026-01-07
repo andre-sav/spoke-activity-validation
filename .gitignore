@@ -1,0 +1,55 @@
+# Spoke Activity Validation - Git Ignore
+
+# Environment and secrets
+.env
+*.env.local
+secrets/
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+
+# Dev artifacts
+task_plan.md
+notes.md
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Output data (large files, regenerable)
+data/output/*.json
+data/output/*.csv
+!data/output/.gitkeep
+
+# Jupyter (if used)
+.ipynb_checkpoints/

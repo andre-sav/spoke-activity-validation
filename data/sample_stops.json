@@ -1,0 +1,90 @@
+{
+  "_comment": "Sample stop data for testing. Mirrors Spoke API response structure.",
+  "stops": [
+    {
+      "id": "plans/test-plan-1/stops/stop-normal",
+      "address": {
+        "address": "123 Main St, San Francisco, CA",
+        "latitude": 37.7749,
+        "longitude": -122.4194
+      },
+      "driverIdentifier": "drivers/bd-001",
+      "deliveryInfo": {
+        "attempted": true,
+        "attemptedAt": 1704067200000,
+        "attemptedLocation": {
+          "latitude": 37.7750,
+          "longitude": -122.4192
+        },
+        "state": "delivered_to_recipient"
+      }
+    },
+    {
+      "id": "plans/test-plan-1/stops/stop-review",
+      "address": {
+        "address": "456 Oak Ave, San Francisco, CA",
+        "latitude": 37.7849,
+        "longitude": -122.4094
+      },
+      "driverIdentifier": "drivers/bd-002",
+      "deliveryInfo": {
+        "attempted": true,
+        "attemptedAt": 1704070800000,
+        "attemptedLocation": {
+          "latitude": 37.7875,
+          "longitude": -122.4060
+        },
+        "state": "delivered_to_recipient"
+      }
+    },
+    {
+      "id": "plans/test-plan-1/stops/stop-escalate",
+      "address": {
+        "address": "789 Market St, San Francisco, CA",
+        "latitude": 37.7749,
+        "longitude": -122.4194
+      },
+      "driverIdentifier": "drivers/bd-001",
+      "deliveryInfo": {
+        "attempted": true,
+        "attemptedAt": 1704074400000,
+        "attemptedLocation": {
+          "latitude": 37.8044,
+          "longitude": -122.2712
+        },
+        "state": "delivered_to_recipient"
+      }
+    },
+    {
+      "id": "plans/test-plan-1/stops/stop-no-gps",
+      "address": {
+        "address": "999 Pine St, San Francisco, CA",
+        "latitude": 37.7900,
+        "longitude": -122.4100
+      },
+      "driverIdentifier": "drivers/bd-003",
+      "deliveryInfo": {
+        "attempted": true,
+        "attemptedAt": 1704078000000,
+        "state": "delivered_to_recipient"
+      }
+    },
+    {
+      "id": "plans/test-plan-1/stops/stop-not-attempted",
+      "address": {
+        "address": "111 First St, San Francisco, CA",
+        "latitude": 37.7800,
+        "longitude": -122.4000
+      },
+      "driverIdentifier": "drivers/bd-002",
+      "deliveryInfo": {
+        "attempted": false
+      }
+    }
+  ],
+  "drivers": {
+    "drivers/bd-001": {"id": "drivers/bd-001", "displayName": "John Smith"},
+    "drivers/bd-002": {"id": "drivers/bd-002", "displayName": "Jane Doe"},
+    "drivers/bd-003": {"id": "drivers/bd-003", "displayName": "Bob Wilson"}
+  }
+}
